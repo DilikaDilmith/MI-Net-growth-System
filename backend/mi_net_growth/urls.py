@@ -17,3 +17,6 @@ urlpatterns = [
     path('', include(router.urls)),
 ]
 
+urlpatterns = [
+    path('', include(router.urls)),
+]
