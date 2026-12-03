@@ -715,6 +715,19 @@ function Records() {
                       : "Save Record"}
                 </button>
 
+                
+                <button
+                  type="submit"
+                  disabled={saving}
+                  className="rounded-lg bg-blue-600 px-5 py-2.5 text-sm font-medium text-white hover:bg-blue-700 disabled:opacity-50"
+                >
+                  {saving
+                    ? "Saving..."
+                    : editingId !== null
+                      ? "Update Record"
+                      : "Save Record"}
+                </button>
+
               </div>
 
             </form>
